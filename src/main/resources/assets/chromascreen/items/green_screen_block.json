@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chromascreen:block/green_screen_block"
+  }
+}
