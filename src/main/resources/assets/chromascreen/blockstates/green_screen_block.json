@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "chromascreen:block/green_screen_block" }
+  }
+}
